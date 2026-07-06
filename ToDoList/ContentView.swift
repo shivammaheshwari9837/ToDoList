@@ -7,6 +7,7 @@
 
 import SwiftUI
 
+// Mock change for PR feature testing
 struct ContentView: View {
     var body: some View {
         VStack {
